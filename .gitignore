@@ -1,0 +1,55 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Build files
+dist/
+build/
+out/
+*.egg-info/
+*.class
+*.o
+*.so
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Dependency lock files (optional based on your workflow)
+package-lock.json
+yarn.lock
+pipfile.lock
+
+# Environment/Secrets
+.env
+.env.*
+.secret
+*.key
+*.pem
+
+# Coverage
+coverage/
+*.lcov
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
